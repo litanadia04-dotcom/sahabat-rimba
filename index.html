@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda - Sahabat Rimba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="aktif">Beranda</a>
+    <a href="hewan.html">Hewan</a>
+    <a href="peduli.html">Peduli</a>
+    <a href="media.html">Video &amp; Audio</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="sitemap.html">Sitemap</a>
+  </header>
+
+  <!-- ===== PEMBUKA DENGAN FOTO LATAR YANG BERGANTI ===== -->
+  <section class="pembuka">
+    <div class="latar">
+      <img src="media/foto/komodo.jpg" alt="Komodo" class="tampil">
+      <img src="media/foto/cendrawasih.jpg" alt="Cendrawasih">
+      <img src="media/foto/anoa.jpg" alt="Anoa">
+      <img src="media/foto/orangutan.jpg" alt="Orangutan">
+      <img src="media/foto/harimau-sumatra.jpg" alt="Harimau Sumatra">
+      <img src="media/foto/badak-jawa.jpg" alt="Badak Jawa">
+    </div>
+
+    <div class="isi">
+      <h1>Kenali hewan langka Indonesia</h1>
+      <p>Indonesia punya hewan yang tidak ditemukan di negara lain. Sayangnya, banyak di antaranya jumlahnya terus menurun karena hutan dibuka dan perburuan liar. Lewat website ini, kita kenalan dengan mereka dan belajar cara menjaganya.</p>
+      <a class="tombol" href="hewan.html">Lihat hewannya</a>
+      <button class="tombol-kecil" onclick="jedaSlide(this)">Jeda foto</button>
+    </div>
+  </section>
+
+  <!-- ===== SAPAAN PENGUNJUNG ===== -->
+  <section>
+    <h2>Sapaan pengunjung</h2>
+    <div class="kotak">
+      <input type="text" id="namaTamu" placeholder="Tulis namamu di sini">
+      <button class="tombol" onclick="sapa()">Sapa saya</button>
+      <button class="tombol" onclick="cekWaktu()">Cek waktu sekarang</button>
+      <p id="pesanSapa">Selamat datang di Sahabat Rimba.</p>
+    </div>
+  </section>
+
+  <!-- ===== RIWAYAT ===== -->
+  <section>
+    <h2>Riwayat perlindungan satwa di Indonesia</h2>
+    <ul class="garis-waktu">
+      <li><b>Abad ke-19</b><br>Alfred Russel Wallace menjelajahi kepulauan Nusantara dan mencatat bahwa satwa di wilayah barat dan timur Indonesia berbeda. Pembatas itu kini dikenal sebagai Garis Wallace.</li>
+      <li><b>1921</b><br>Kawasan Ujung Kulon di Banten ditetapkan sebagai cagar alam untuk melindungi badak Jawa.</li>
+      <li><b>1980</b><br>Ujung Kulon dan Komodo ditetapkan sebagai taman nasional.</li>
+      <li><b>1990</b><br>Terbit Undang-Undang Nomor 5 Tahun 1990 tentang konservasi sumber daya alam hayati dan ekosistemnya, yang menjadi dasar perlindungan satwa.</li>
+      <li><b>1991</b><br>Taman Nasional Ujung Kulon dan Taman Nasional Komodo diakui sebagai Warisan Dunia UNESCO.</li>
+      <li><b>1993</b><br>Tanggal 5 November ditetapkan sebagai Hari Cinta Puspa dan Satwa Nasional.</li>
+    </ul>
+    <p class="fakta">Sumber: <a href="https://id.wikipedia.org/wiki/Taman_Nasional_Ujung_Kulon">Wikipedia - Taman Nasional Ujung Kulon</a> dan <a href="https://id.wikipedia.org/wiki/Taman_Nasional_Komodo">Wikipedia - Taman Nasional Komodo</a>. Daftar lengkap ada di halaman <a href="referensi.html">Referensi</a>.</p>
+  </section>
+
+  <!-- ===== JELAJAHI ===== -->
+  <section>
+    <h2>Jelajahi</h2>
+    <div class="daftar">
+      <a class="menu-kotak" href="hewan.html"><h3>Hewan</h3><p>Enam hewan langka beserta penjelasan lengkapnya.</p></a>
+      <a class="menu-kotak" href="peduli.html"><h3>Peduli</h3><p>Kenapa hewan jadi langka dan apa yang bisa kita lakukan.</p></a>
+      <a class="menu-kotak" href="media.html"><h3>Video &amp; Audio</h3><p>Tonton video dan dengarkan suara alam.</p></a>
+      <a class="menu-kotak" href="kontak.html"><h3>Kontak</h3><p>Kirim saran atau pesan untuk kami.</p></a>
+    </div>
+  </section>
+
+  <footer>Sahabat Rimba - Tugas Besar Pemrograman - Nadia Lita Saiba</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

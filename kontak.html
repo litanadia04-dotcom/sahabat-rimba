@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak - Sahabat Rimba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">Beranda</a>
+    <a href="hewan.html">Hewan</a>
+    <a href="peduli.html">Peduli</a>
+    <a href="media.html">Video &amp; Audio</a>
+    <a href="kontak.html" class="aktif">Kontak</a>
+    <a href="sitemap.html">Sitemap</a>
+  </header>
+
+  <section>
+    <h2>Kontak</h2>
+    <p>Punya saran atau ingin bercerita tentang hewan favoritmu? Tulis di sini.</p>
+
+    <form id="formKontak" onsubmit="return cekForm()">
+      <label>Nama</label>
+      <input type="text" id="nama">
+
+      <label>Email</label>
+      <input type="text" id="email">
+
+      <label>Hewan favorit</label>
+      <select id="favorit">
+        <option value="">-- pilih --</option>
+        <option>Komodo</option>
+        <option>Cendrawasih</option>
+        <option>Anoa</option>
+        <option>Orangutan</option>
+        <option>Harimau Sumatra</option>
+        <option>Badak Jawa</option>
+      </select>
+
+      <label>Pesan</label>
+      <textarea id="pesan" rows="3"></textarea>
+
+      <button class="tombol" type="submit">Kirim</button>
+      <p id="galat" class="galat"></p>
+    </form>
+
+    <!-- Hasil setelah pesan dikirim -->
+    <div id="hasil" class="kotak" hidden></div>
+  </section>
+
+  <section>
+    <h2>Riwayat pesan</h2>
+    <p>Pesan yang pernah kamu kirim dari browser ini tersimpan di sini.</p>
+    <div id="riwayat"></div>
+    <button class="tombol" onclick="hapusRiwayat()">Hapus riwayat</button>
+  </section>
+
+  <footer>Sahabat Rimba - Tugas Besar Pemrograman - Nadia Lita Saiba</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

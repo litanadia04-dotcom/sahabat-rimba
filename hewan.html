@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hewan - Sahabat Rimba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU: setiap link membuka halaman lain -->
+<header>
+  <a href="index.html">Beranda</a>
+  <a href="hewan.html" class="aktif">Hewan</a>
+  <a href="peduli.html">Peduli</a>
+  <a href="media.html">Video &amp; Audio</a>
+  <a href="kontak.html">Kontak</a>
+  <a href="sitemap.html">Sitemap</a>
+</header>
+
+  <section>
+    <h2>Hewan langka</h2>
+    <p>Klik "Baca selengkapnya" untuk membaca penjelasan lengkap tiap hewan.</p>
+    <div class="daftar">
+
+      <div class="kartu">
+        <img src="media/foto/komodo.jpg" alt="Komodo">
+        <h3>Komodo</h3>
+        <p>Kadal terbesar di dunia.</p>
+        <p class="fakta"><b>Asal:</b> Nusa Tenggara Timur<br><b>Status:</b> Terancam punah</p>
+        <p class="detail" hidden>Komodo bisa mencapai panjang sekitar 3 meter dengan berat puluhan kilogram. Hewan ini hidup di Pulau Komodo, Rinca, dan beberapa pulau kecil di sekitarnya, termasuk sebagian Pulau Flores. Komodo memburu rusa, babi hutan, bahkan kerbau, dan gigitannya mengandung bisa yang melemahkan mangsa. Karena hanya hidup di wilayah yang sempit, komodo mudah terancam oleh kerusakan habitat dan berkurangnya mangsa. Kawasan Taman Nasional Komodo dilindungi dan sudah diakui sebagai Situs Warisan Dunia UNESCO.</p>
+        <button onclick="bukaDetail(this)">Baca selengkapnya</button>
+      </div>
+
+      <div class="kartu">
+        <img src="media/foto/cendrawasih.jpg" alt="Cendrawasih">
+        <h3>Cendrawasih</h3>
+        <p>Burung paling cantik.</p>
+        <p class="fakta"><b>Asal:</b> Papua<br><b>Status:</b> Dilindungi</p>
+        <p class="detail" hidden>Burung eksotis endemik Papua yang terkenal dengan bulu hiasan jantan yang sangat indah serta tarian kawin yang memukau. Dalam bahasa Inggris dijuluki bird of paradise atau burung surga. Si jantan akan menari dan memamerkan bulunya di atas pohon untuk menarik perhatian betina. Ada puluhan jenis cendrawasih, dan sebagian besar hidup di hutan Papua. Ancaman terbesarnya adalah perburuan untuk diambil bulunya serta hutan yang semakin berkurang.</p>
+        <button onclick="bukaDetail(this)">Baca selengkapnya</button>
+      </div>
+
+      <div class="kartu">
+        <img src="media/foto/anoa.jpg" alt="Anoa">
+        <h3>Anoa</h3>
+        <p>Kerbau kerdil dari Sulawesi.</p>
+        <p class="fakta"><b>Asal:</b> Sulawesi<br><b>Status:</b> Terancam punah</p>
+        <p class="detail" hidden>Satwa mamalia endemik Sulawesi yang menyerupai kerbau bertubuh mungil dengan tanduk lurus meruncing ke belakang. Tingginya hanya sekitar satu meter, jauh lebih kecil dari kerbau biasa. Anoa bersifat pemalu dan lebih suka hidup menyendiri atau berpasangan di dalam hutan. Ada dua jenis, yaitu anoa dataran rendah dan anoa pegunungan. Populasinya menurun karena diburu dan hutan tempat tinggalnya dibuka untuk lahan.</p>
+        <button onclick="bukaDetail(this)">Baca selengkapnya</button>
+      </div>
+
+      <div class="kartu">
+        <img src="media/foto/orangutan.jpg" alt="Orangutan">
+        <h3>Orangutan</h3>
+        <p>Si orang hutan dari Kalimantan.</p>
+        <p class="fakta"><b>Asal:</b> Kalimantan dan Sumatra<br><b>Status:</b> Sangat terancam punah</p>
+        <p class="detail" hidden>Nama orangutan berarti orang hutan. Mereka menghabiskan hampir seluruh hidupnya di atas pohon, memakan buah-buahan, dan membuat sarang baru setiap malam dari ranting dan daun. Orangutan melahirkan satu anak dalam jangka waktu yang sangat lama, sekitar enam hingga sembilan tahun sekali, sehingga jumlahnya sulit bertambah. Ada tiga jenis orangutan: Kalimantan, Sumatra, dan Tapanuli. Hutan mereka terus berkurang karena dibuka untuk perkebunan dan terbakar.</p>
+        <button onclick="bukaDetail(this)">Baca selengkapnya</button>
+      </div>
+
+      <div class="kartu">
+        <img src="media/foto/harimau-sumatra.jpg" alt="Harimau Sumatra">
+        <h3>Harimau Sumatra</h3>
+        <p>Harimau terkecil di dunia.</p>
+        <p class="fakta"><b>Asal:</b> Sumatra<br><b>Status:</b> Sangat terancam punah</p>
+        <p class="detail" hidden>Harimau Sumatra hanya ada di Pulau Sumatra dan merupakan jenis harimau yang ukurannya paling kecil. Bulunya lebih gelap dengan garis-garis hitam yang rapat. Jumlahnya diperkirakan hanya sekitar 400 ekor di alam liar. Mereka hidup di hutan seperti kawasan Bukit Barisan dan Kerinci Seblat. Ancamannya adalah perburuan, hilangnya hutan, dan konflik dengan manusia ketika hutan makin menyempit.</p>
+        <button onclick="bukaDetail(this)">Baca selengkapnya</button>
+      </div>
+
+      <div class="kartu">
+        <img src="media/foto/badak-jawa.jpg" alt="Badak Jawa">
+        <h3>Badak Jawa</h3>
+        <p>Badak bercula satu.</p>
+        <p class="fakta"><b>Asal:</b> Banten (Ujung Kulon)<br><b>Status:</b> Sangat terancam punah</p>
+        <p class="detail" hidden>Badak Jawa hanya hidup di satu tempat di dunia, yaitu Taman Nasional Ujung Kulon di Banten. Jumlahnya kurang dari 100 ekor, sehingga termasuk hewan paling langka di dunia. Berbeda dengan badak India, badak Jawa hanya memiliki satu cula. Mereka hidup menyendiri dan memakan daun serta pucuk tanaman. Karena hidup di satu kawasan kecil, bencana alam atau penyakit bisa sangat membahayakan seluruh populasinya.</p>
+        <button onclick="bukaDetail(this)">Baca selengkapnya</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>Sahabat Rimba - Tugas Besar Pemrograman - Nadia Lita Saiba</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
