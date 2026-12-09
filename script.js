@@ -176,3 +176,77 @@ function hapusRiwayat(){
   document.getElementById("hasil").hidden = true;
 }
 tampilRiwayat();
+
+// ===== E. CARI & FILTER HEWAN (halaman Hewan) =====
+var statusAktif = "semua";
+
+function aturFilter(status, tombol) {
+  statusAktif = status;
+  var semuaTombol = document.querySelectorAll(".filter-btn");
+  for (var i = 0; i < semuaTombol.length; i++) {
+    semuaTombol[i].classList.remove("aktif");
+  }
+  if (tombol) {
+    tombol.classList.add("aktif");
+  }
+  saringHewan();
+}
+
+function saringHewan() {
+  var inputCari = document.getElementById("cariHewan");
+  var kata = inputCari ? inputCari.value.toLowerCase().trim() : "";
+  var kartu = document.querySelectorAll(".daftar .kartu");
+
+  for (var i = 0; i < kartu.length; i++) {
+    var nama = kartu[i].querySelector("h3").textContent.toLowerCase();
+    var fakta = kartu[i].querySelector(".fakta").textContent.toLowerCase();
+
+    var cocokNama = nama.indexOf(kata) !== -1;
+    var cocokStatus = false;
+
+    if (statusAktif === "semua") {
+      cocokStatus = true;
+    } else if (statusAktif === "sangat") {
+      cocokStatus = fakta.indexOf("sangat terancam punah") !== -1;
+    } else if (statusAktif === "terancam") {
+      cocokStatus = fakta.indexOf("terancam punah") !== -1 && fakta.indexOf("sangat terancam punah") === -1;
+    } else if (statusAktif === "dilindungi") {
+      cocokStatus = fakta.indexOf("dilindungi") !== -1;
+    }
+
+    kartu[i].style.display = (cocokNama && cocokStatus) ? "" : "none";
+  }
+}
+
+// ===== F. KUIS MINI SATWA (halaman Peduli) =====
+function cekKuis() {
+  var kunci = { q1: "b", q2: "c", q3: "a" };
+  var skor = 0;
+  var terjawab = 0;
+
+  for (var soal in kunci) {
+    var pilihan = document.querySelector('input[name="' + soal + '"]:checked');
+    if (pilihan) {
+      terjawab++;
+      if (pilihan.value === kunci[soal]) {
+        skor++;
+      }
+    }
+  }
+
+  var hasil = document.getElementById("hasilKuis");
+  if (terjawab < 3) {
+    hasil.textContent = "Jawab semua 3 pertanyaan dulu ya!";
+    hasil.className = "galat";
+    return;
+  }
+
+  hasil.className = "";
+  if (skor === 3) {
+    hasil.textContent = "Skor 3/3! Keren, kamu beneran Sahabat Rimba sejati!";
+  } else if (skor === 2) {
+    hasil.textContent = "Skor 2/3! Bagus, tinggal sedikit lagi sempurna.";
+  } else {
+    hasil.textContent = "Skor " + skor + "/3. Yuk baca lagi halaman Hewan biar makin kenal!";
+  }
+}
