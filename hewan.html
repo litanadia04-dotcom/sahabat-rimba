@@ -18,9 +18,18 @@
   <a href="sitemap.html">Sitemap</a>
 </header>
 
-  <section>
+<section>
     <h2>Hewan langka</h2>
     <p>Klik "Baca selengkapnya" untuk membaca penjelasan lengkap tiap hewan.</p>
+
+    <div class="filter-bar">
+      <input type="text" id="cariHewan" placeholder="Cari nama hewan..." onkeyup="saringHewan()">
+      <button class="filter-btn aktif" onclick="aturFilter('semua', this)">Semua</button>
+      <button class="filter-btn" onclick="aturFilter('sangat', this)">Sangat terancam</button>
+      <button class="filter-btn" onclick="aturFilter('terancam', this)">Terancam punah</button>
+      <button class="filter-btn" onclick="aturFilter('dilindungi', this)">Dilindungi</button>
+    </div>
+
     <div class="daftar">
 
       <div class="kartu">
