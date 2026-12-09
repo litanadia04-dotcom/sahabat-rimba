@@ -278,3 +278,47 @@ footer {
   color: #5b6f64;
   font-size: 0.9rem;
 }
+
+/* ===== 8. FILTER HEWAN & KUIS MINI ===== */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 16px 0 22px;
+}
+.filter-bar input {
+  flex: 1 1 220px;
+  margin: 0;
+}
+.filter-btn {
+  background: #ffffff;
+  color: #1b4332;
+  border: 2px solid #cde0d5;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.filter-btn:hover,
+.filter-btn.aktif {
+  background: #2a9d8f;
+  color: #ffffff;
+  border-color: #2a9d8f;
+}
+.kuis-soal {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #d8e6dd;
+}
+.kuis-soal label {
+  display: block;
+  margin: 6px 0;
+  cursor: pointer;
+}
+.kuis-soal input[type="radio"] {
+  width: auto;
+  margin: 0 8px 0 0;
+}
